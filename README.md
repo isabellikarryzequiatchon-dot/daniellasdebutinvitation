@@ -43,7 +43,7 @@
         <header class="text-center mb-10">
             <p class="text-lg font-body text-pink-400 mb-2 tracking-widest uppercase">You Are Invited To</p>
             <h1 class="text-6xl md:text-7xl font-elegant font-light text-pink-600 leading-none">
-                The Gilded Bloom
+                Daniella's 18th Birthday
             </h1>
             <h2 class="text-xl font-elegant font-light text-gray-500 mt-4">
                 A Midsummer Night's Gathering
